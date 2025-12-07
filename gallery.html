@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>معرض الصور</title>
+  <style>
+    .slider {
+      width: 350px;
+      height: 600px;
+      overflow: hidden;
+      margin: auto;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+    }
+    .slides {
+      display: flex;
+      width: calc(350px * 3);
+      animation: slide 12s infinite;
+    }
+    .slides img {
+      width: 350px;
+      height: 600px;
+      object-fit: cover;
+    }
+    @keyframes slide {
+      0%   { transform: translateX(0); }
+      30%  { transform: translateX(0); }
+      35%  { transform: translateX(-350px); }
+      65%  { transform: translateX(-350px); }
+      70%  { transform: translateX(-700px); }
+      95%  { transform: translateX(-700px); }
+      100% { transform: translateX(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h4>مرحباً بك في مدونتي</h4>
+     <nav>
+     <a href="index.html">الرئيسية </a> |
+     <a href="skills.html"> المهارات </a> |
+     <a href="projects.html">المشاريع </a> |
+     <a href="gallery.html"> معرض الصور </a> |
+     <a href="web-concept.html">مفاهيم الموقع</a> |
+     <a href="contact.html">التواصل </a>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+    <section>
+      <h3>البداية</h3>
+      <div class="slider">
+        <div class="slides">
+          <img src="images/photo1.jpeg" alt="Happiness is not a destination it is a way of LIFE" loading="lazy">
+          <img src="images/photo2.jpeg" alt="Think outside the BOX" loading="lazy">
+          <img src="images/photo3.jpeg" alt="Think positively, EAT healthy, work hard, Stay strong, Relax often, Live Forever" loading="lazy">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <hr>
+    <p>Asi3m blog © 2025</p>
+  </footer>
+</body>
+</html>

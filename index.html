@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>الصفحة الرئيسية</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      header {
+        background: #f8f9fa;
+        padding: 12px 20px;
+        border-bottom: 1px solid #ddd;
+      }
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .brand img.logo {
+        height: 60px;
+        width: auto;
+        border-radius: 6px;
+      }
+      .brand h1 {
+        margin: 0;
+        font-size: 20px;
+        color: #222;
+      }
+      nav.top-nav {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      nav.top-nav a {
+        color: #333;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 6px 8px;
+      }
+      nav.top-nav a:hover {
+        color: #0b8457;
+      }
+      main nav ul {
+        list-style: none;
+        padding: 0;
+        margin: 10px 0;
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      main nav ul li a {
+        text-decoration: none;
+        color: #0b5e3a;
+      }
+      @media (max-width: 600px) {
+        .header-inner {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        nav.top-nav {
+          flex-wrap: wrap;
+          gap: 8px;
+        }
+        .brand img.logo {
+          height: 48px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="header-inner">
+        <div class="brand">
+          <a href="index.html" aria-label="العودة إلى الرئيسية">
+            <img src="logo/logo.png" alt="شعار مدونتي" class="logo" />
+          </a>
+          <h1>مدونتي الشخصية</h1>
+        </div>
+        <nav class="top-nav" aria-label="روابط الموقع">
+          <a href="index.html">الرئيسية</a>
+          <a href="skills.html">المهارات</a>
+          <a href="projects.html">المشاريع</a>
+          <a href="gallery.html">معرض الصور</a>
+          <a href="web-concept.html">مفاهيم الموقع</a>
+          <a href="contact.html">التواصل</a>
+        </nav>
+      </div>
+
+      <hr />
+    </header>
+
+    <main>
+      <section>
+        <h3>البداية</h3>
+        <nav>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="skills.html">المهارات</a></li>
+            <li><a href="projects.html">المشاريع</a></li>
+            <li><a href="gallery.html">معرض الصور</a></li>
+            <li><a href="web-concept.html">مفاهيم الموقع</a></li>
+            <li><a href="contact.html">التواصل</a></li>
+          </ul>
+        </nav>
+
+        <p>
+          كل خطوة تخطوها هي رحلة ستكتب على صفحات حياتك، عليك ان تختار بعناية أين ستضع خطوتك القادمة.
+        </p>
+        <p>
+          عندما تعود نفسك على أن تحسب خُطاك قبل أن تتقدم، ذلك يجعلك ملم بتفاصيل حياتك و يمكننك ذلك من اتخاذ قرارات جيدة.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <hr />
+      <p>Asi3m blog © 2025</p>
+    </footer>
+  </body>
+</html>
